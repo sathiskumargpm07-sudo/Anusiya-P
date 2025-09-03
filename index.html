@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Digital portfolio </title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>My Portfolio</title>
+
+  <style>
+
+    /* ===== Global Styles ===== */
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body { font-family: Arial, sans-serif; background: #f4f4f9; color: #333; }
+
+    h2 { text-align: center; margin-bottom: 20px; }
+
+    /* ===== Header ===== */
+
+    header {
+
+      background: #222;
+
+      color: #fff;
+
+      padding: 20px;
+
+      text-align: center;
+
+      position: sticky;
+
+      top: 0;
+
+      z-index: 1000;
+
+    }
+
+    nav ul { list-style: none; display: flex; justify-content: center; }
+
+    nav ul li { margin: 0 15px; }
+
+    nav ul li a { color: #fff; text-decoration: none; font-weight: bold; }
+
+    nav ul li a:hover { color: #ff9800; }
+
+    /* ===== Sections ===== */
+
+    section { padding: 50px 20px; max-width: 1000px; margin: auto; }
+
+    /* About */
+
+    #about p { text-align: center; font-size: 1.1em; }
+
+    /* Projects */
+
+    .projects { display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; }
+
+    .card {
+
+      background: #fff; border-radius: 12px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+
+      width: 280px; padding: 20px; text-align: center; transition: transform 0.3s;
+
+    }
+
+    .card:hover { transform: translateY(-10px); }
+
+    /* Contact */
+
+    form { display: flex; flex-direction: column; max-width: 400px; margin: auto; }
+
+    form input, form textarea {
+
+      margin-bottom: 15px; padding: 10px; border: 1px solid #ccc; border-radius: 8px;
+
+    }
+
+    form button {
+
+      padding: 10px; background: #222; color: #fff; border: none; border-radius: 8px;
+
+      cursor: pointer; font-weight: bold;
+
+    }
+
+    form button:hover { background: #ff9800; }
+
+    /* Footer */
+
+    footer {
+
+      background: #222; color: #fff; text-align: center; padding: 15px; margin-top: 30px;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- ===== Header ===== -->
+
+  <header>
+
+    <h1>My Portfolio</h1>
+
+    <p>Web Developer | Designer | Creator</p>
+
+    <nav>
+
+      <ul>
+
+        <li><a href="#about">About</a></li>
+
+        <li><a href="#projects">Projects</a></li>
+
+        <li><a href="#contact">Contact</a></li>
+
+      </ul>
+
+    </nav>
+
+  </header>
+
+  <!-- ===== About Section ===== -->
+
+  <section id="about">
+
+    <h2>About Me</h2>
+
+    <p>Hello! I'm a passionate web developer who enjoys creating modern and responsive websites.  
+
+       I love learning new technologies and bringing ideas to life on the web.</p>
+
+  </section>
+
+  <!-- ===== Projects Section ===== -->
+
+  <section id="projects">
+
+    <h2>My Projects</h2>
+
+    <div class="projects">
+
+      <div class="card">
+
+        <h3>Portfolio Website</h3>
+
+        <p>A personal portfolio built with HTML, CSS, and JavaScript.</p>
+
+      </div>
+
+      <div class="card">
+
+        <h3>To-Do App</h3>
+
+        <p>Task manager app with local storage support.</p>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Weather App</h3>
+
+        <p>Weather forecast app using an API for real-time updates.</p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ===== Contact Section ===== -->
+
+  <section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+
+      <input type="text" id="name" placeholder="Your Name" required>
+
+      <input type="email" id="email" placeholder="Your Email" required>
+
+      <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+
+      <button type="submit">Send</button>
+
+    </form>
+
+  </section>
+
+  <!-- ===== Footer ===== -->
+
+  <footer>
+
+    <p>&copy; 2025 My Portfolio. All rights reserved.</p>
+
+  </footer>
+
+  <!-- ===== JavaScript ===== -->
+
+  <script>
+
+    // Smooth scroll for navigation
+
+    document.querySelectorAll('nav a').forEach(anchor => {
+
+      anchor.addEventListener('click', function(e) {
+
+        e.preventDefault();
+
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+
+          behavior: 'smooth'
+
+        });
+
+      });
+
+    });
+
+    // Contact form validation
+
+    document.getElementById("contactForm").addEventListener("submit", function(e){
+
+      e.preventDefault();
+
+      const name = document.getElementById("name").value;
+
+      const email = document.getElementById("email").value;
+
+      const message = document.getElementById("message").value;
+
+      if(name && email && message){
+
+        alert("Thank you, " + name + "! Your message has been sent.");
+
+        this.reset();
+
+      } else {
+
+        alert("Please fill all fields.");
+
+      }
+
+    });
+
+  </script>
+
+</body>
+
+</html>
+<!-- partial -->
+  
+</body>
+</html>
